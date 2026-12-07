@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T11:18:29Z",
-  "git_sha": "770379e",
-  "total_unique_domains": 3240332,
+  "generated_at": "2026-12-07T12:18:48Z",
+  "git_sha": "0e2c683",
+  "total_unique_domains": 3224445,
   "sources": {
     "stevenblack_hosts": 80605,
     "blp_abuse": 434677,
@@ -13,8 +13,8 @@
     "bbcan177_ms3": 17326,
     "joewein_dombl": 181,
     "Stevenblack_addware.": 80605,
-    "oisd_big": 213916,
-    "hagezi_aggrssive.": 278578
+    "oisd_big": 214216,
+    "hagezi_aggrssive.": 260012
   },
   "failed_sources": [
     "hagezi_nrd14 (download failed)"
